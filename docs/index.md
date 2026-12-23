@@ -26,7 +26,7 @@ features:
   - title: Multi-Currency Billing & Tax Reports
     details: Create PDF invoices, accept Stripe, Razorpay & UPI QR payments (/i/{token}), automate reminders, track FX expenses, and export GSTR-1 & Tax CSVs.
   - title: Offline-First Desktop App + Sync
-    details: Run SleekDesk natively on Windows, Linux, or macOS with embedded SQLite, Quick Capture, system tray shortcuts, and 60-second background cloud sync.
-  - title: Teams, AI Copilot & REST API
-    details: Collaborate with role-based access control (Owner, Admin, Member, Contractor), draft proposals & scan contracts with AI, and integrate via REST API v1 & webhooks.
+    details: Run SleekDesk natively on Windows (.msi) and Linux (.AppImage) with embedded SQLite, Quick Capture, system tray shortcuts, and 60-second background cloud sync.
+  - title: Teams, RBAC & REST API
+    details: Collaborate with role-based access control (Owner, Admin, Member, Contractor), audit logs, and integrate via REST API v1 & webhooks.
 ---

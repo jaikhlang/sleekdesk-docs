@@ -27,7 +27,7 @@ export default defineConfig({
           { text: 'Introduction', link: '/' },
           { text: 'Who SleekDesk Is For', link: '/who-is-it-for' },
           { text: 'Features & Data Models', link: '/features-and-modules' },
-          { text: 'Subscription Plans & AI', link: '/plans-and-pricing' },
+          { text: 'Subscription Plans', link: '/plans-and-pricing' },
         ],
       },
       {

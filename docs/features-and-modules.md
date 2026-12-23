@@ -13,7 +13,7 @@ SleekDesk shares a unified Rust + Inertia/React architecture across both **Sleek
 | Invoices, Payments, Recurring & Reminders | Yes | Yes | Online gateway checkout runs on Web |
 | Expenses, Multi-Currency FX & Tax/GSTR-1 Reports | Yes | Yes | CSV exports & native save dialog on Desktop |
 | Workspaces, Team RBAC & Notifications | Yes | Yes | Entitlements & seats sync from Web |
-| AI Proposal Writer & Contract Risk Scanner | Yes | Yes | Uses workspace credits or BYOK key |
+| AI Proposal Writer & Contract Risk Scanner | Disabled | Disabled | Currently paused by platform configuration |
 | REST API v1 (`/api/v1/*`) & Webhooks | Yes | Synced | Cloud API endpoints served by Web |
 | Offline SQLite, Tray Shortcuts & Quick Capture | — | Yes | Desktop-exclusive native shell |
 | 60s Background Cloud Sync & Conflict Resolution | Sync Server | Sync Client | Bi-directional `sync_id` merge |
@@ -47,11 +47,11 @@ SleekDesk shares a unified Rust + Inertia/React architecture across both **Sleek
 - **`RecurringInvoice` & `ReminderLog`:** Automated recurring retainer schedules and idempotent overdue/upcoming invoice reminders.
 - **`Expense`:** Business & billable expenses with category, receipt upload, FX rate, base-currency calculation, and 1-click pass-through onto invoices.
 
-### Teams, AI, Developers & Sync
+### Teams, Governance, Developers & Sync
 - **`Workspace` & `WorkspaceMember`:** Multi-tenant workspaces with role-based permissions (`owner`, `admin`, `member`, `contractor`) and invitations.
 - **`Notification`:** In-app activity notifications for bookings, approvals, signatures, and payments.
-- **`AiUsageLedger` & `AiCreditPurchase`:** Monthly credit metering, top-up packs, and workspace BYOK (Bring Your Own Key) configuration.
 - **`Subscription`:** SaaS plan tier (`starter`, `pro`, `studio`), billing interval, and Stripe/Razorpay subscription state.
+- **`AiUsageLedger` & `AiCreditPurchase`:** *(Currently disabled)* Credit metering and top-up records when AI features are enabled.
 - **`ApiToken`, `WebhookEndpoint` & `AuditLog`:** Bearer API v1 access, HMAC-signed outgoing webhooks with retries, and CSV-exportable audit logs.
 - **`SyncToken`, `SyncConflict` & `MobileDevice`:** Desktop pairing tokens, merge conflict records, and companion device registrations.
 - **`AffiliateCommission`:** 20% recurring referral tracking.

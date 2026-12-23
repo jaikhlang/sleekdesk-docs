@@ -5,9 +5,9 @@ The **SleekDesk Desktop App** packages the full SleekDesk workspace in a fast, n
 ## 1. Installation
 
 Download the latest installer for your operating system from [sleekdesk.app](https://sleekdesk.app):
-- **Windows:** `sleekdesk-windows-x64-setup.exe` (NSIS installer for Windows 10/11 x64)
+- **Windows:** `sleekdesk-windows-x64.msi` (MSI installer for Windows 10/11 x64)
 - **Linux:** `sleekdesk-linux-x86_64.AppImage`
-- **macOS:** `sleekdesk-macos-universal.dmg` (Apple Silicon & Intel, when published)
+- **macOS:** Universal `.dmg` (coming soon — currently paused in release builds)
 
 ## 2. First Launch & Workspace Pairing
 

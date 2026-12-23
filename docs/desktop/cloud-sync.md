@@ -23,7 +23,7 @@ You can revoke any paired desktop device anytime from **Billings → Settings** 
 
 Every synced entity (settings, clients, services, projects, milestones, tasks, time entries, project files, inquiries, proposals, contracts, templates, invoices, payments, expenses) carries a stable UUID **`sync_id`** and **`updated_at`** timestamp:
 
-1. **Pull:** The desktop app fetches remote changes modified since your last sync cursor (`/api/sync/pull?since=...`), applies non-conflicting updates locally, and updates workspace plan entitlements and AI credit balances.
+1. **Pull:** The desktop app fetches remote changes modified since your last sync cursor (`/api/sync/pull?since=...`), applies non-conflicting updates locally, and updates workspace plan entitlements.
 2. **Push:** Local changes snapshotted before the pull are sent to `/api/sync/push` so pulled records are never echoed back.
 3. **Conflicts:** If the same record was edited both locally and in the cloud since the last sync, SleekDesk logs a **`SyncConflict`** instead of silently overwriting your work. You'll see a badge in the sidebar and can choose **Keep Local** or **Keep Cloud** under **Billings → Backup & Sync** (`/billings/portability`).
 

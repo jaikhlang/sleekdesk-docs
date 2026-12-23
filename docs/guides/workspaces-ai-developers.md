@@ -1,4 +1,4 @@
-# Workspaces, AI Copilot, Free Tools & Developer API
+# Workspaces, RBAC, Free Tools & Developer API
 
 ## 1. Workspaces & Team RBAC (`/workspaces`)
 
@@ -10,11 +10,9 @@
   - **Contractor:** Assigned projects, tasks, and time entries only.
 - **Notifications (`/notifications`):** Real-time alerts for new inquiries, bookings, milestone approvals, contract signatures, and invoice payments.
 
-## 2. AI Copilot (Proposal Writer & Contract Risk Scanner)
+## 2. AI Copilot *(Currently Disabled)*
 
-When enabled by the platform administrator:
-- **AI Proposal Writer:** On `/billings/proposals/create`, enter short bullet notes (e.g., *"4-week SaaS MVP + Stripe"*) and click **Draft with AI** to generate structured scope and line items.
-- **AI Contract Risk Scanner (`/billings/ai/contract-scanner`):** Paste contract text or upload `.txt`, `.md`, `.pdf`, or `.docx` agreements to scan for risky clauses and liability gaps. PII is scrubbed before AI requests, and usage is metered against your workspace's monthly/bonus AI credits (or your own BYOK key).
+AI Proposal Writer (`/billings/proposals/create`) and AI Contract Risk Scanner (`/billings/ai/contract-scanner`) are built into the codebase but **currently disabled** alongside AI plans and AI credit top-ups.
 
 ## 3. Public Free Tools (`/tools`)
 
